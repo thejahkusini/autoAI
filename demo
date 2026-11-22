@@ -1,0 +1,56 @@
+Project Entry
+
+HR Services AI Assistant (Internal Chatbot) | CGI
+[Month Year] – Present | Team size: [X]
+
+Tech Stack: Python, FastAPI, LangChain, Azure OpenAI (GPT), RAG, Azure AI Search / FAISS, React, PostgreSQL, Docker, Azure DevOps (CI/CD), Git
+
+Bullet Points (pick 5 to 7)
+Developed an internal AI-powered HR assistant that answers employee queries on leave, payroll, benefits, and policies, reducing repetitive HR tickets by [X]%.
+Designed and implemented a Retrieval-Augmented Generation (RAG) pipeline covering document ingestion, chunking, embedding generation, and semantic search over HR policy documents.
+Built RESTful APIs using FastAPI to handle chat requests, authentication, and LLM calls, serving [X]+ employees.
+Integrated Azure OpenAI (GPT) with prompt engineering techniques to generate accurate, source-grounded responses and minimize hallucinations.
+Used LangChain for retrievers, prompt templates, and conversation memory; [implemented LangGraph workflows for multi-step query routing and HR escalation].
+Developed a React-based chat interface and integrated it with backend APIs, with chat history and [streaming responses].
+Set up CI/CD pipelines in Azure DevOps to automate testing, Docker image builds, and deployments across dev, QA, and production.
+Implemented secure access using SSO/token-based authentication and Key Vault for secrets, ensuring HR data privacy.
+Improved answer relevance by tuning chunk size, top-k retrieval, and prompts, achieving [X]% accuracy in internal testing.
+Skills Section
+Languages: Python, JavaScript, SQL
+GenAI: RAG, LLMs, Prompt Engineering, Embeddings, Vector Databases, LangChain, LangGraph
+Backend: FastAPI / Flask, REST APIs
+Frontend: React, HTML, CSS
+Cloud and DevOps: Azure, Docker, Azure DevOps, Git, CI/CD
+Databases: PostgreSQL, FAISS / Azure AI Search
+Tips
+Start each bullet with an action verb (Developed, Built, Designed, Integrated, Automated).
+Add numbers wherever you honestly can: users, response time, tickets reduced, accuracy, time saved.
+Don't list a technology you can't explain. If you didn't use LangGraph or CI/CD, remove that bullet.
+Keep it to one page for under 5 to 6 years of experience, with 5 to 7 bullets per project.
+Match the job description. If the role asks for Agentic AI or LangGraph, move those points to the top.
+
+If you share your actual stack and what you personally did, I can tailor these bullets and add realistic metrics wording.
+
+fill that x places & give me
+
+Weighing realistic placeholder figures for the résumé.
+
+Here is the filled version. The numbers are realistic estimates, not your real data. Before you submit, change them to what you actually know or can reasonably justify, because interviewers often ask "how did you measure that 30%?"
+
+Project Entry
+
+HR Services AI Assistant (Internal Chatbot) | CGI
+June 2025 – Present | Team size: 5
+
+Tech Stack: Python, FastAPI, LangChain, Azure OpenAI (GPT-4o), RAG, Azure AI Search, React, PostgreSQL, Docker, Azure DevOps (CI/CD), Git
+
+Bullet Points
+Developed an internal AI-powered HR assistant that answers employee queries on leave, payroll, benefits, and policies, reducing repetitive HR tickets by ~30%.
+Designed and implemented a Retrieval-Augmented Generation (RAG) pipeline covering ingestion, chunking, embedding generation, and semantic search over 150+ HR policy documents.
+Built RESTful APIs using FastAPI to handle chat requests, authentication, and LLM calls, supporting 2,000+ employees with an average response time under 3 seconds.
+Integrated Azure OpenAI (GPT) with prompt engineering techniques to generate source-grounded responses, reducing hallucinated answers by ~40% compared to the baseline LLM.
+Used LangChain for retrievers, prompt templates, and conversation memory, and implemented LangGraph workflows for query routing and escalation to the HR team.
+Developed a React-based chat interface with chat history and streaming responses, integrated with backend APIs.
+Set up CI/CD pipelines in Azure DevOps to automate testing, Docker builds, and deployments across dev, QA, and production, cutting release time by ~50%.
+Implemented secure access using SSO/token-based authentication and Azure Key Vault, ensuring HR data privacy.
+Improved answer relevance by tuning chunk size, top-k retrieval, and prompts, achieving ~85% accuracy on an internal test set of 100+ HR questions.
